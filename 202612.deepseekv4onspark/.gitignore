@@ -1,0 +1,4 @@
+# Private overrides: real IPs / host names for this deployment. Never commit
+# (see README.md §4.5 and dsv4.conf). Kept out of git even when this folder
+# is moved or cloned elsewhere.
+scripts/dsv4.local.conf

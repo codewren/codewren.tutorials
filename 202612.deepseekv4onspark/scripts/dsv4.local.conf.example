@@ -1,0 +1,47 @@
+# Template for your private overrides: scripts/dsv4.local.conf
+# ---------------------------------------------------------------------------
+# Copy this file to scripts/dsv4.local.conf on the box that serves the API
+# (spark1), then fill in YOUR values:
+#
+#     cp scripts/dsv4.local.conf.example scripts/dsv4.local.conf
+#
+# dsv4.local.conf is git-ignored on purpose (README.md section 4.5) because it
+# holds real IP addresses and host names. This template is committed so a fresh
+# deployment can be reconstructed after a clone / folder move.
+#
+# How dsv4.conf uses these two values:
+#   HEAD_CX_IP  this box's address on ConnectX link A. Used as the vLLM
+#               multi-node master address, and start.sh derives the worker's
+#               link address by replacing the last number with 2.
+#   WORKER_SSH  how spark1 reaches spark2 (worker): "user@addr". Host name or
+#               IP, reachable with passwordless SSH (README.md section 4.3).
+# ---------------------------------------------------------------------------
+
+# Address of THIS box (spark1 / API head) on ConnectX link A, in the range
+# you set with setup-connectx.sh (README.md section 4.2). Replace with yours.
+HEAD_CX_IP=10.0.10.1
+
+# How spark1 reaches spark2 (the worker). Replace host name or IP with yours.
+WORKER_SSH=brains@spark2
+
+# ---- Optional: override any other setting from dsv4.conf by uncommenting ----
+# Only set what differs from dsv4.conf; then restart with ./stop.sh && ./start.sh
+#
+# IMAGE=nvcr.io/nvidia/vllm:26.11-py3
+# MODEL_DIR=/home/brains/models/DeepSeek-V4-Flash-0731
+# SERVED_NAME=deepseek-v4-flash
+# CONTAINER=dsv4
+# PORT=8000
+# API_KEY_FILE=/home/brains/llm/api-key
+# GPU_MEM_UTIL=0.78            # use 0.80 with SPEC_METHOD=dspark
+# MAX_MODEL_LEN=524288
+# MAX_NUM_SEQS=8
+# MAX_BATCHED_TOKENS=8192
+# KV_CACHE_DTYPE=auto
+# PARALLEL=tp                  # tp or pp
+# MASTER_PORT=29501
+# SPEC_METHOD=off              # off or dspark
+# SPEC_TOKENS=
+# NCCL_IB_HCA=rocep1s0f0,roceP2p1s0f0
+# NCCL_IB_GID_INDEX=3
+# SOCKET_IFNAME=enp1s0f0np0

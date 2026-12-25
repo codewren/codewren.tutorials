@@ -1,0 +1,14 @@
+#!/bin/sh
+# Podman 4.9 cannot parse CDI 0.7 (additionalGids). Write a 0.5.0 copy of NVIDIA's spec as
+# "podman.local/gpu" for the rootless "brains" deployment. Run by nvidia-cdi-refresh.service.
+set -eu
+python3 - <<'P'
+import yaml, os
+s = yaml.safe_load(open('/var/run/cdi/nvidia.yaml'))
+s['cdiVersion'] = '0.5.0'; s['kind'] = 'podman.local/gpu'
+for e in [s.get('containerEdits', {})] + [d['containerEdits'] for d in s['devices']]:
+    e.pop('additionalGids', None)
+t = '/var/run/cdi/.podman-compat.tmp'
+open(t, 'w').write(yaml.safe_dump(s)); os.chmod(t, 0o644)
+os.rename(t, '/var/run/cdi/podman-compat.yaml')
+P
