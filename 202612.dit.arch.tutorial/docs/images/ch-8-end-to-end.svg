@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 135" width="960" height="135" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">End-to-end run: prompt to 121 frames</title>
+<desc id="d">Flow diagram. Stage 1 8 DiT calls 6,144 tokens to Upsample latent 2×; Stage 2 3 DiT calls 24,576 tokens to Diffusion decoder 1 step; Diffusion decoder 1 step to 121 frames 1024 × 1536; Prompt to Encode text once; Encode text once to Stage 1 8 DiT calls 6,144 tokens; Upsample latent 2× to Stage 2 3 DiT calls 24,576 tokens.</desc>
+<rect x="0.5" y="0.5" width="959" height="134" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M96 52L112 52"/><path d="M120 52L111 57L111 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M226 52L242 52"/><path d="M250 52L241 57L241 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M366 52L382 52"/><path d="M390 52L381 57L381 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M488 52L504 52"/><path d="M512 52L503 57L503 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M632 52L648 52"/><path d="M656 52L647 57L647 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M794 52L810 52"/><path d="M818 52L809 57L809 47z" fill="#666666"/>
+<rect x="16.0" y="32.0" width="80" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="56.0" y="56.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Prompt</text>
+<rect x="120.0" y="23.0" width="106" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="173.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Encode text</text>
+<text x="173.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">once</text>
+<rect x="250.0" y="14.0" width="116" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="308.0" y="38.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Stage 1</text>
+<text x="308.0" y="56.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">8 DiT calls</text>
+<text x="308.0" y="74.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">6,144 tokens</text>
+<rect x="390.0" y="23.0" width="98" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="439.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Upsample</text>
+<text x="439.0" y="65.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">latent 2×</text>
+<rect x="512.0" y="14.0" width="120" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="572.0" y="38.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Stage 2</text>
+<text x="572.0" y="56.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">3 DiT calls</text>
+<text x="572.0" y="74.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">24,576 tokens</text>
+<rect x="656.0" y="23.0" width="138" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="725.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Diffusion decoder</text>
+<text x="725.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1 step</text>
+<rect x="818.0" y="23.0" width="108" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="872.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">121 frames</text>
+<text x="872.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1024 × 1536</text>
+<rect x="20" y="109" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="120.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="109" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="120.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+</svg>

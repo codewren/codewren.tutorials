@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 385" width="900" height="385" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Three conditioning paths into the video stream: prompt, first frame and soundtrack</title>
+<desc id="d">Flow diagram. Clean tokens noise mask 0 to Video stream of the DiT (replace tokens); VAE encoder to Clean tokens noise mask 0; Gemma 4 12B features from all layers to Projection; Image to VAE encoder; Connector 8 blocks to Video stream of the DiT (cross-attention); Audio tokens 25 per second to Audio stream; 1,024 token slots to Gemma 4 12B features from all layers; Audio stream to Video stream of the DiT (cross-attention both directions); Projection to Connector 8 blocks.</desc>
+<rect x="0.5" y="0.5" width="899" height="384" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="20" y="10" width="554" height="112" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="32" y="30" font-size="13" text-anchor="start" fill="#666666" font-weight="700">Prompt</text>
+<rect x="20" y="140" width="554" height="90" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="32" y="160" font-size="13" text-anchor="start" fill="#666666" font-weight="700">First frame</text>
+<rect x="20" y="250" width="554" height="90" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="32" y="270" font-size="13" text-anchor="start" fill="#666666" font-weight="700">Soundtrack</text>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M145 78L165 78"/><path d="M173 78L164 83L164 73z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M329 78L343 78"/><path d="M351 78L342 83L342 73z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M435 78L449 78"/><path d="M457 78L448 83L448 73z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M301 190L315 190"/><path d="M323 190L314 195L314 185z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M435 190L444 190"/><path d="M452 190L443 195L443 185z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M435 300L444 300"/><path d="M452 300L443 305L443 295z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M553 78L735 78"/><path d="M743 78L734 83L734 73z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M558 190L735 190"/><path d="M743 190L734 195L734 185z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M566 300L735 300"/><path d="M743 300L734 305L734 295z" fill="#666666"/><path d="M558 300L567 295L567 305z" fill="#666666"/>
+<rect x="35.0" y="49.0" width="110" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="90" y="73.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">1,024</text>
+<text x="90" y="91.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">token slots</text>
+<rect x="173.0" y="40.0" width="156" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="251" y="64.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Gemma 4 12B</text>
+<text x="251" y="82.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">features from</text>
+<text x="251" y="100.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">all layers</text>
+<rect x="351.0" y="58.0" width="84" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="393" y="82.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Projection</text>
+<rect x="457.0" y="49.0" width="96" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="505" y="73.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Connector</text>
+<text x="505" y="91.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">8 blocks</text>
+<rect x="201.0" y="170.0" width="100" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="251" y="194.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Image</text>
+<rect x="323.0" y="170.0" width="112" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="379" y="194.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">VAE encoder</text>
+<rect x="452.0" y="161.0" width="106" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="505" y="185.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Clean tokens</text>
+<text x="505" y="203.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">noise mask 0</text>
+<rect x="323.0" y="271.0" width="112" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="379" y="295.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Audio tokens</text>
+<text x="379" y="313.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">25 per second</text>
+<rect x="452.0" y="280.0" width="106" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="505" y="304.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Audio stream</text>
+<rect x="743.0" y="30.0" width="130" height="320" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="808" y="185.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video stream</text>
+<text x="808" y="203.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">of the DiT</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="658" y="70" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">cross-attention</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="658" y="182" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">replace tokens</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="658" y="277" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">cross-attention</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="658" y="292" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">both directions</text>
+<rect x="20" y="359" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="370.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="359" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="370.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+</svg>

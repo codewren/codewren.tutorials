@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 135" width="876" height="135" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Two-stage sampling: a small first stage, a latent upsampler and a short second stage</title>
+<desc id="d">Flow diagram. Noise 6,144 tokens to Stage 1 8 steps; Add noise to level 0.909 to Stage 2 3 steps 24,576 tokens; Stage 1 8 steps to Latent upsampler 2× height and width; Stage 2 3 steps 24,576 tokens to Decoder; Latent upsampler 2× height and width to Add noise to level 0.909.</desc>
+<rect x="0.5" y="0.5" width="875" height="134" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M136 52L158 52"/><path d="M166 52L157 57L157 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M260 52L282 52"/><path d="M290 52L281 57L281 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M432 52L454 52"/><path d="M462 52L453 57L453 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M580 52L602 52"/><path d="M610 52L601 57L601 47z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M732 52L754 52"/><path d="M762 52L753 57L753 47z" fill="#666666"/>
+<rect x="20.0" y="23.0" width="116" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="78.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Noise</text>
+<text x="78.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">6,144 tokens</text>
+<rect x="166.0" y="23.0" width="94" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="213.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Stage 1</text>
+<text x="213.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">8 steps</text>
+<rect x="290.0" y="14.0" width="142" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="361.0" y="38.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Latent upsampler</text>
+<text x="361.0" y="56.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">2× height</text>
+<text x="361.0" y="74.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">and width</text>
+<rect x="462.0" y="23.0" width="118" height="58" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="521.0" y="47.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Add noise</text>
+<text x="521.0" y="65.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">to level 0.909</text>
+<rect x="610.0" y="14.0" width="122" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="671.0" y="38.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Stage 2</text>
+<text x="671.0" y="56.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">3 steps</text>
+<text x="671.0" y="74.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">24,576 tokens</text>
+<rect x="762.0" y="32.0" width="94" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="809.0" y="56.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Decoder</text>
+<rect x="20" y="109" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="120.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="109" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="120.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="109" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="120.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>

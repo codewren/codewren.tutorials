@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 300" width="1090" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Which part runs when: the DiT loops over latents, and the VAE decoder runs once at the end</title>
+<desc id="d">Flow diagram. VAE decoder once to Video; VAE encoder only with an image to Noisy latent (clean tokens); Final latent to VAE decoder once; First frame (optional) to VAE encoder only with an image; Noisy latent to DiT every step; Random noise to Noisy latent; Sampler step slightly cleaner latent to Final latent (after the last step); Sampler step slightly cleaner latent to Noisy latent (repeat); DiT every step to Sampler step slightly cleaner latent.</desc>
+<rect x="0.5" y="0.5" width="1089" height="299" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="303" y="105" width="453" height="152" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="315" y="248" font-size="13" text-anchor="start" fill="#666666" font-weight="700">Denoising loop: latents only</text>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4" d="M130 65L155 65"/><path d="M163 65L154 70L154 60z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4" d="M293 65L370 65L370 127"/><path d="M370 135L375 126L365 126z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M134 155L309 155"/><path d="M317 155L308 160L308 150z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M423 155L445 155"/><path d="M453 155L444 160L444 150z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M547 155L570 155"/><path d="M578 155L569 160L569 150z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M660 184L660 212L370 212L370 183"/><path d="M370 175L365 184L375 184z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M660 126L660 65L777 65"/><path d="M785 65L776 70L776 60z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M835 85L835 118"/><path d="M835 126L840 117L830 117z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M889 155L952 155"/><path d="M960 155L951 160L951 150z" fill="#666666"/>
+<rect x="20.0" y="36.0" width="110" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="60.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">First frame</text>
+<text x="75" y="78.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">(optional)</text>
+<rect x="163.0" y="36.0" width="130" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="228" y="60.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">VAE encoder</text>
+<text x="228" y="78.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">only with an image</text>
+<rect x="16.0" y="135.0" width="118" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="159.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Random noise</text>
+<rect x="317.0" y="135.0" width="106" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="370" y="159.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Noisy latent</text>
+<rect x="453.0" y="126.0" width="94" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="500" y="150.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">DiT</text>
+<text x="500" y="168.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">every step</text>
+<rect x="578.0" y="126.0" width="164" height="58" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="660" y="150.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Sampler step</text>
+<text x="660" y="168.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">slightly cleaner latent</text>
+<rect x="785.0" y="45.0" width="100" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="835" y="69.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Final latent</text>
+<rect x="781.0" y="126.0" width="108" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="835" y="150.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">VAE decoder</text>
+<text x="835" y="168.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">once</text>
+<rect x="960.0" y="135.0" width="80" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="1000" y="159.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="338" y="57" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">clean tokens</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="515" y="227" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">repeat</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="715" y="57" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">after the last step</text>
+<rect x="20" y="274" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="285.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="274" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="285.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="274" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="285.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>

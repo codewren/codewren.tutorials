@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Two kinds of VAE decoder: the common one-pass decoder and the emerging diffusion decoder</title>
+<desc id="d">Flow diagram. One-pass decoder CogVideoX, HunyuanVideo, Wan, LTX-2 to Pixels (common practice); Diffusion decoder LTX-2.5, CDT, One-DVA, Epsilon-VAE, SSDD, PiD to Pixels (emerging); Final latent to One-pass decoder CogVideoX, HunyuanVideo, Wan, LTX-2; Final latent to Diffusion decoder LTX-2.5, CDT, One-DVA, Epsilon-VAE, SSDD, PiD.</desc>
+<rect x="0.5" y="0.5" width="799" height="239" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M128 105L185 105L185 57L237 57"/><path d="M245 57L236 62L236 52z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M128 105L185 105L185 153L237 153"/><path d="M245 153L236 158L236 148z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M475 57L675 57"/><path d="M683 57L674 62L674 52z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M475 153L675 153"/><path d="M683 153L674 158L674 148z" fill="#666666"/>
+<rect x="22.0" y="85.0" width="106" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="109.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Final latent</text>
+<rect x="245.0" y="19.0" width="230" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="360" y="43.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">One-pass decoder</text>
+<text x="360" y="61.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">CogVideoX, HunyuanVideo,</text>
+<text x="360" y="79.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">Wan, LTX-2</text>
+<rect x="245.0" y="115.0" width="230" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="360" y="139.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Diffusion decoder</text>
+<text x="360" y="157.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">LTX-2.5, CDT, One-DVA,</text>
+<text x="360" y="175.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">Epsilon-VAE, SSDD, PiD</text>
+<rect x="683.0" y="19.0" width="84" height="172" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="725" y="109.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Pixels</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="578" y="49" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">common practice</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="578" y="145" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">emerging</text>
+<rect x="20" y="214" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="225.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="214" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="225.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+</svg>

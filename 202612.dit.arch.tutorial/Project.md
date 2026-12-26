@@ -1,0 +1,2 @@
+- **Name:** `Inside Video Diffusion Transformers: Exploring DiT, Latent Encoding, and Diffusion Decoding with LTX-2.5`
+- **Summary:** `A practical, code-first guide to how modern text-to-video models work under the hood. Using Lightricks’ open-weights LTX-2.5 (22B) as a reference architecture, this tutorial traces the full generation pipeline—from 3D spatio-temporal VAE encoding into an 8× compressed latent space and denoising inside the Diffusion Transformer (DiT), to final pixel reconstruction using LTX-2.5’s Diffusion Video Decoder.`

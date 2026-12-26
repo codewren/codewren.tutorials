@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 422" width="780" height="422" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Distilled noise schedules</title>
+<desc id="d">Stage 1 noise levels: 1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0. Stage 2 levels: 0.909375, 0.725, 0.421875, 0, the same as the last four levels of stage 1.</desc>
+<rect x="0.5" y="0.5" width="779" height="421" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="28" font-size="13" text-anchor="start" fill="#666666" font-weight="400">Noise level σ at each step (step 0 = start)</text>
+<text x="20" y="70" font-size="15" text-anchor="start" fill="#191919" font-weight="700">Stage 1</text>
+<text x="20" y="90" font-size="13" text-anchor="start" fill="#666666" font-weight="400">8 steps</text>
+<path d="M115 195H740" stroke="#c2c2c2"/>
+<text x="747" y="199.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">0</text>
+<path d="M115 130H740" stroke="#e7e7e7"/>
+<text x="747" y="134.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">0.5</text>
+<path d="M115 65H740" stroke="#e7e7e7"/>
+<text x="747" y="69.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">1</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="125,65 200,65.8125 275,66.625 350,67.4375 425,68.25 500,76.7812 575,100.75 650,140.156 725,195"/>
+<circle cx="125" cy="65" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="125" y="54.0" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1.0</text>
+<circle cx="200" cy="65.8125" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="200" y="54.8125" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.99375</text>
+<circle cx="275" cy="66.625" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="275" y="55.625" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.9875</text>
+<circle cx="350" cy="67.4375" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="350" y="56.4375" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.98125</text>
+<circle cx="425" cy="68.25" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="425" y="57.25" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.975</text>
+<circle cx="500" cy="76.7812" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="500" y="65.78125" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.909375</text>
+<circle cx="575" cy="100.75" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="583" y="89.75" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0.725</text>
+<circle cx="650" cy="140.156" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="658" y="129.15625" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0.421875</text>
+<circle cx="725" cy="195" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="733" y="184.0" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0</text>
+<text x="20" y="260" font-size="15" text-anchor="start" fill="#191919" font-weight="700">Stage 2</text>
+<text x="20" y="280" font-size="13" text-anchor="start" fill="#666666" font-weight="400">3 steps</text>
+<path d="M490 385H740" stroke="#c2c2c2"/>
+<text x="747" y="389.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">0</text>
+<path d="M490 320H740" stroke="#e7e7e7"/>
+<text x="747" y="324.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">0.5</text>
+<path d="M490 255H740" stroke="#e7e7e7"/>
+<text x="747" y="259.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400">1</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="500,266.781 575,290.75 650,330.156 725,385"/>
+<circle cx="500" cy="266.781" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="500" y="255.78125" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">0.909375</text>
+<circle cx="575" cy="290.75" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="583" y="279.75" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0.725</text>
+<circle cx="650" cy="330.156" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="658" y="319.15625" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0.421875</text>
+<circle cx="725" cy="385" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="5" x="733" y="374.0" font-size="12" text-anchor="start" fill="#191919" font-weight="400">0</text>
+<text x="125" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">0</text>
+<text x="200" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">1</text>
+<text x="275" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<text x="350" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">3</text>
+<text x="425" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">4</text>
+<text x="500" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">5</text>
+<text x="575" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">6</text>
+<text x="650" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">7</text>
+<text x="725" y="215" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">8</text>
+<text x="500" y="405" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">0</text>
+<text x="575" y="405" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">1</text>
+<text x="650" y="405" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<text x="725" y="405" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">3</text>
+<text x="20" y="215" font-size="12" text-anchor="start" fill="#666666" font-weight="400">step</text>
+<text x="470" y="405" font-size="12" text-anchor="end" fill="#666666" font-weight="400">step</text>
+<text x="265" y="330" font-size="13" text-anchor="middle" fill="#666666" font-weight="400">Stage 2 reuses the last four levels of stage 1.</text>
+</svg>

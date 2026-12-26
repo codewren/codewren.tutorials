@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="820" height="230" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Latent grid to tokens, with 3D RoPE angles fed to the DiT blocks</title>
+<desc id="d">Flow diagram. Flatten grid 24,576 × 128 to Linear layer 24,576 × 4,096; Linear layer 24,576 × 4,096 to DiT blocks; 3D RoPE angles time, height, width to DiT blocks (rotate Q and K); Latent 128 × 16 × 32 × 48 to Flatten grid 24,576 × 128; Latent 128 × 16 × 32 × 48 to 3D RoPE angles time, height, width (grid coordinates).</desc>
+<rect x="0.5" y="0.5" width="819" height="229" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M165 55L232 55"/><path d="M240 55L231 60L231 50z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M370 55L437 55"/><path d="M445 55L436 60L436 50z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M575 55L642 55"/><path d="M650 55L641 60L641 50z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4" d="M95 84L95 155L314 155"/><path d="M322 155L313 160L313 150z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4" d="M492 155L715 155L715 83"/><path d="M715 75L710 84L720 84z" fill="#666666"/>
+<rect x="25.0" y="26.0" width="140" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="95" y="50.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Latent</text>
+<text x="95" y="68.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">128 × 16 × 32 × 48</text>
+<rect x="240.0" y="26.0" width="130" height="58" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="305" y="50.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Flatten grid</text>
+<text x="305" y="68.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">24,576 × 128</text>
+<rect x="445.0" y="26.0" width="130" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="510" y="50.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Linear layer</text>
+<text x="510" y="68.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">24,576 × 4,096</text>
+<rect x="650.0" y="35.0" width="130" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="715" y="59.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">DiT blocks</text>
+<rect x="322.0" y="126.0" width="170" height="58" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="407" y="150.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">3D RoPE angles</text>
+<text x="407" y="168.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">time, height, width</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="205" y="147" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">grid coordinates</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="605" y="147" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">rotate Q and K</text>
+<rect x="20" y="204" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="215.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="204" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="215.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="204" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="215.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>

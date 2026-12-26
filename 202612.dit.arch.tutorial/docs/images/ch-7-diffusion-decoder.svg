@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" width="760" height="325" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Diffusion video decoder: noise-free stages 1 to 4 give context to the diffusion stage 5</title>
+<desc id="d">Flow diagram. Add context, local attention, feed-forward to Video 121 × 1024 × 1536; Pixel noise 121 × 1024 × 1536 to Patchify 4×4; Patchify 4×4 to Add context, local attention, feed-forward; Stages 1 to 4 upsample, no noise to Context y 121 × 256 × 384; Context y 121 × 256 × 384 to Add context, local attention, feed-forward; Clean latent 16 × 32 × 48 to Stages 1 to 4 upsample, no noise.</desc>
+<rect x="0.5" y="0.5" width="759" height="324" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="200" y="125" width="345" height="145" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="212" y="145" font-size="13" text-anchor="start" fill="#666666" font-weight="700">Stage 5: diffusion, 8 blocks</text>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M163 50L188 50"/><path d="M196 50L187 55L187 45z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M348 50L385 50"/><path d="M393 50L384 55L384 45z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M165 215L208 215"/><path d="M216 215L207 220L207 210z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M328 215L389 215"/><path d="M397 215L388 220L388 210z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M462 79L462 169"/><path d="M462 177L467 168L457 168z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M527 215L582 215"/><path d="M590 215L581 220L581 210z" fill="#666666"/>
+<rect x="27.0" y="21.0" width="136" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="95" y="45.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Clean latent</text>
+<text x="95" y="63.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">16 × 32 × 48</text>
+<rect x="196.0" y="21.0" width="152" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="272" y="45.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Stages 1 to 4</text>
+<text x="272" y="63.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">upsample, no noise</text>
+<rect x="393.0" y="21.0" width="138" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="462" y="45.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Context y</text>
+<text x="462" y="63.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">121 × 256 × 384</text>
+<rect x="25.0" y="186.0" width="140" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="95" y="210.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Pixel noise</text>
+<text x="95" y="228.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">121 × 1024 × 1536</text>
+<rect x="216.0" y="195.0" width="112" height="40" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="272" y="219.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Patchify 4×4</text>
+<rect x="397.0" y="177.0" width="130" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="462" y="201.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Add context,</text>
+<text x="462" y="219.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">local attention,</text>
+<text x="462" y="237.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">feed-forward</text>
+<rect x="590.0" y="186.0" width="140" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="660" y="210.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video</text>
+<text x="660" y="228.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">121 × 1024 × 1536</text>
+<rect x="20" y="299" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="310.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="299" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="310.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="299" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="310.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>

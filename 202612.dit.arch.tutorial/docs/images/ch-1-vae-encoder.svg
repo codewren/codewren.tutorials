@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 150" width="1010" height="150" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Video VAE encoder shapes, from pixels to normalized latent</title>
+<desc id="d">Flow diagram. ÷2 space 256 × 121 × 128 × 192 to ÷2 time 512 × 61 × 128 × 192; ÷2 time 512 × 61 × 128 × 192 to ÷2 time and space 1024 × 31 × 64 × 96; ÷2 time and space 1024 × 31 × 64 × 96 to ÷2 time and space 1024 × 16 × 32 × 48; ÷2 time and space 1024 × 16 × 32 × 48 to Mean and normalize 128 × 16 × 32 × 48; Patchify 4×4 48 × 121 × 256 × 384 to ÷2 space 256 × 121 × 128 × 192; Video 3 × 121 × 1024 × 1536 to Patchify 4×4 48 × 121 × 256 × 384.</desc>
+<rect x="0.5" y="0.5" width="1009" height="149" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M134 62L148 62"/><path d="M156 62L147 67L147 57z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M274 62L288 62"/><path d="M296 62L287 67L287 57z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M414 62L428 62"/><path d="M436 62L427 67L427 57z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M554 62L568 62"/><path d="M576 62L567 67L567 57z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M694 62L708 62"/><path d="M716 62L707 67L707 57z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M834 62L848 62"/><path d="M856 62L847 67L847 57z" fill="#666666"/>
+<rect x="16.0" y="24.0" width="118" height="76" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75.0" y="48.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video</text>
+<text x="75.0" y="66.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">3 × 121 ×</text>
+<text x="75.0" y="84.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1024 × 1536</text>
+<rect x="156.0" y="24.0" width="118" height="76" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="215.0" y="48.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Patchify 4×4</text>
+<text x="215.0" y="66.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">48 × 121 ×</text>
+<text x="215.0" y="84.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">256 × 384</text>
+<rect x="296.0" y="24.0" width="118" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="355.0" y="48.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">÷2 space</text>
+<text x="355.0" y="66.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">256 × 121 ×</text>
+<text x="355.0" y="84.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">128 × 192</text>
+<rect x="436.0" y="24.0" width="118" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="495.0" y="48.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">÷2 time</text>
+<text x="495.0" y="66.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">512 × 61 ×</text>
+<text x="495.0" y="84.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">128 × 192</text>
+<rect x="576.0" y="15.0" width="118" height="94" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="635.0" y="39.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">÷2 time</text>
+<text x="635.0" y="57.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">and space</text>
+<text x="635.0" y="75.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1024 × 31 ×</text>
+<text x="635.0" y="93.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">64 × 96</text>
+<rect x="716.0" y="15.0" width="118" height="94" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="775.0" y="39.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">÷2 time</text>
+<text x="775.0" y="57.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">and space</text>
+<text x="775.0" y="75.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">1024 × 16 ×</text>
+<text x="775.0" y="93.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">32 × 48</text>
+<rect x="856.0" y="15.0" width="118" height="94" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="915.0" y="39.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Mean and</text>
+<text x="915.0" y="57.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">normalize</text>
+<text x="915.0" y="75.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">128 × 16 ×</text>
+<text x="915.0" y="93.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">32 × 48</text>
+<rect x="20" y="124" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="135.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="124" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="135.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="124" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="135.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>

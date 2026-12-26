@@ -4,8 +4,7 @@ Copy the prompt below into a coding agent, run from the project root, to regener
 docs
 
 ```text
-Write a tutorial, as Markdown files under `docs/`, that explains [ how a decoder-only
-Transformer LLM works during INFERENCE: from raw text in to the next token out.]. The 
+Write a tutorial, as Markdown files under `docs/`, that explains the area which the name and summary is in the Project.md . The 
 tutorial is chapter based.
 
 Audience: engineers new to the area. Tone: concise, tutorial-style.

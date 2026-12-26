@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 350" width="1010" height="350" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title id="t">Full pipeline from prompt, first frame and noise to video</title>
+<desc id="d">Flow diagram. 48 DiT blocks to Sampler step; Diffusion video decoder Ch 7 to Video; Video VAE encoder Ch 1 to Tokens + 3D RoPE; Text encoder Gemma 4 12B + connector to 48 DiT blocks; First frame (optional) to Video VAE encoder Ch 1; Prompt to Text encoder Gemma 4 12B + connector; Sampler step to Diffusion video decoder Ch 7; Sampler step to Tokens + 3D RoPE (repeat); Tokens + 3D RoPE to 48 DiT blocks; Gaussian noise to Tokens + 3D RoPE.</desc>
+<rect x="0.5" y="0.5" width="1009" height="349" rx="8" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="353" y="95" width="391" height="160" rx="8" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="365" y="115" font-size="13" text-anchor="start" fill="#666666" font-weight="700">Denoising loop, Ch 2 to 6</text>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M130 65L152 65"/><path d="M160 65L151 70L151 60z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M330 65L579 65L579 147"/><path d="M579 155L584 146L574 146z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M130 175L162 175"/><path d="M170 175L161 180L161 170z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M320 175L357 175"/><path d="M365 175L356 180L356 170z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M136 275L343 275L343 189L357 189"/><path d="M365 189L356 194L356 184z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M465 175L484 175"/><path d="M492 175L483 180L483 170z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M602 175L620 175"/><path d="M628 175L619 180L619 170z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M680 195L680 235L415 235L415 212"/><path d="M415 204L410 213L420 213z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M732 175L772 175"/><path d="M780 175L771 180L771 170z" fill="#666666"/>
+<path fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" d="M904 175L916 175"/><path d="M924 175L915 180L915 170z" fill="#666666"/>
+<rect x="20.0" y="45.0" width="110" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="69.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Prompt</text>
+<rect x="160.0" y="27.0" width="170" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="245" y="51.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Text encoder</text>
+<text x="245" y="69.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">Gemma 4 12B</text>
+<text x="245" y="87.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">+ connector</text>
+<rect x="20.0" y="146.0" width="110" height="58" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="170.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">First frame</text>
+<text x="75" y="188.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">(optional)</text>
+<rect x="170.0" y="146.0" width="150" height="58" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="245" y="170.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video VAE encoder</text>
+<text x="245" y="188.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">Ch 1</text>
+<rect x="14.0" y="255.0" width="122" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="75" y="279.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Gaussian noise</text>
+<rect x="365.0" y="146.0" width="100" height="58" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="415" y="170.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Tokens</text>
+<text x="415" y="188.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">+ 3D RoPE</text>
+<rect x="492.0" y="155.0" width="110" height="40" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="547" y="179.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">48 DiT blocks</text>
+<rect x="628.0" y="155.0" width="104" height="40" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="680" y="179.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Sampler step</text>
+<rect x="780.0" y="137.0" width="124" height="76" rx="6" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="842" y="161.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Diffusion</text>
+<text x="842" y="179.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">video decoder</text>
+<text x="842" y="197.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="400">Ch 7</text>
+<rect x="924.0" y="155.0" width="66" height="40" rx="6" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="957" y="179.5" font-size="13" text-anchor="middle" fill="#191919" font-weight="700">Video</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="547" y="249" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">repeat</text>
+<rect x="20" y="324" width="14" height="14" rx="3" fill="#dbeafb" stroke="#257de0" stroke-width="1.5"/>
+<text x="40" y="335.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">data</text>
+<rect x="92" y="324" width="14" height="14" rx="3" fill="#d2f3ec" stroke="#00b894" stroke-width="1.5"/>
+<text x="112" y="335.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">neural network</text>
+<rect x="244" y="324" width="14" height="14" rx="3" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="264" y="335.5" font-size="12" text-anchor="start" fill="#666666" font-weight="400">operation</text>
+</svg>
